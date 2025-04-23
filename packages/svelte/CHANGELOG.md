@@ -1,5 +1,11 @@
 # svelte
 
+## 5.28.3
+
+### Patch Changes
+
+- fix: allow characters in the supplementary special-purpose plane ([#15823](https://github.com/sveltejs/svelte/pull/15823))
+
 ## 5.28.2
 
 ### Patch Changes
